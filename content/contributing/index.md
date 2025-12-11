@@ -17,5 +17,5 @@ children:
   - /writing-for-github-docs
   - /style-guide-and-content-model
   - /collaborating-on-github-docs
-  - /setting-up-your-environment-to-work-on-github-docs
+  - /jksetting-up-your-environment-to-work-on-github-docs
 ---
